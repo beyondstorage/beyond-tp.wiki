@@ -1,1 +1,1 @@
-[Discussion](https://github.com/aos-dev/aos-dev/discussions)
+[Discussions](https://github.com/aos-dev/aos-dev/discussions)
