@@ -8,5 +8,6 @@ Welcome to the dm wiki, a collection of information about the dm data transfer s
 
 - [[Roadmap]]
 - [[Design]]
+- [[Options]]
 - [[Services]]
 - [[Meeting Notes]]
