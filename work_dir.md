@@ -1,0 +1,1 @@
+`work_dir` is the current working directory for service, default to `/`.
